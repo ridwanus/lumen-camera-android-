@@ -15,6 +15,7 @@ import android.widget.Button
 import android.widget.TextView
 import org.json.JSONArray
 import org.json.JSONObject
+import java.util.Locale
 
 class MainActivity : Activity() {
     private lateinit var statusText: TextView
