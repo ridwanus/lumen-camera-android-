@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#090A0B"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LUMEN"
+        android:textColor="#F4F5F0"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.12" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="CAMERA HARDWARE INSPECTOR  •  v0.1.0"
+        android:textColor="#A8AD9E"
+        android:textSize="11sp"
+        android:letterSpacing="0.08" />
+
+    <Button
+        android:id="@+id/scanButton"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginTop="24dp"
+        android:text="SCAN CAMERA HARDWARE"
+        android:textColor="#10120B"
+        android:backgroundTint="#D6FF5F" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="Ready to inspect this device."
+        android:textColor="#D6FF5F"
+        android:textSize="13sp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="12dp"
+        android:fillViewport="true">
+
+        <TextView
+            android:id="@+id/reportText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#141619"
+            android:padding="16dp"
+            android:text="No scan performed yet.\n\nTap SCAN CAMERA HARDWARE to read Camera2 capabilities."
+            android:textColor="#E7E9E2"
+            android:textSize="13sp"
+            android:fontFamily="monospace"
+            android:lineSpacingExtra="4dp" />
+    </ScrollView>
+
+    <Button
+        android:id="@+id/exportButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="12dp"
+        android:text="EXPORT JSON REPORT"
+        android:textColor="#F4F5F0"
+        android:backgroundTint="#292D2B"
+        android:enabled="false" />
+</LinearLayout>
