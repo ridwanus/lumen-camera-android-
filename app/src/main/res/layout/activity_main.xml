@@ -19,7 +19,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="2dp"
-        android:text="CAMERA HARDWARE INSPECTOR  •  v0.1.0"
+        android:text="DEEP CAMERA INSPECTOR  •  v0.2.0"
         android:textColor="#A8AD9E"
         android:textSize="11sp"
         android:letterSpacing="0.08" />
@@ -29,7 +29,7 @@
         android:layout_width="match_parent"
         android:layout_height="54dp"
         android:layout_marginTop="24dp"
-        android:text="SCAN CAMERA HARDWARE"
+        android:text="RUN DEEP INSPECTION"
         android:textColor="#10120B"
         android:backgroundTint="#D6FF5F" />
 
@@ -38,7 +38,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="14dp"
-        android:text="Ready to inspect this device."
+        android:text="Ready to inspect Camera2 and high-resolution streams."
         android:textColor="#D6FF5F"
         android:textSize="13sp" />
 
@@ -55,7 +55,7 @@
             android:layout_height="wrap_content"
             android:background="#141619"
             android:padding="16dp"
-            android:text="No scan performed yet.\n\nTap SCAN CAMERA HARDWARE to read Camera2 capabilities."
+            android:text="No inspection performed yet.\n\nTap RUN DEEP INSPECTION to examine standard and high-resolution Camera2 output streams."
             android:textColor="#E7E9E2"
             android:textSize="13sp"
             android:fontFamily="monospace"
