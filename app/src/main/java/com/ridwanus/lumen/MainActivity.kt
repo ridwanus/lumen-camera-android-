@@ -11,14 +11,10 @@ import android.hardware.camera2.params.StreamConfigurationMap
 import android.graphics.ImageFormat
 import android.net.Uri
 import android.os.Bundle
-import android.provider.DocumentsContract
 import android.widget.Button
 import android.widget.TextView
-import androidx.core.app.ActivityCompat
-import androidx.core.content.ContextCompat
 import org.json.JSONArray
 import org.json.JSONObject
-import java.util.Locale
 
 class MainActivity : Activity() {
     private lateinit var statusText: TextView
@@ -40,13 +36,12 @@ class MainActivity : Activity() {
         exportButton = findViewById(R.id.exportButton)
 
         findViewById<Button>(R.id.scanButton).setOnClickListener {
-            if (ContextCompat.checkSelfPermission(this, Manifest.permission.CAMERA)
+            if (checkSelfPermission(Manifest.permission.CAMERA)
                 == PackageManager.PERMISSION_GRANTED
             ) {
                 scanCameras()
             } else {
-                ActivityCompat.requestPermissions(
-                    this,
+                requestPermissions(
                     arrayOf(Manifest.permission.CAMERA),
                     CAMERA_PERMISSION_REQUEST
                 )
